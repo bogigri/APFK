@@ -4,6 +4,8 @@
 
 > Версия 1.1.0 · Windows 10/11 x64 · Electron
 
+[![Release](https://img.shields.io/github/v/release/bogigri/APFK?style=flat&label=release&color=brightgreen)](https://github.com/bogigri/APFK/releases) [![Downloads](https://img.shields.io/github/downloads/bogigri/APFK/total?style=flat&label=downloads&color=brightgreen)](https://github.com/bogigri/APFK/releases) [![Stars](https://img.shields.io/github/stars/bogigri/APFK?style=flat&label=Stars&logo=github)](https://github.com/bogigri/APFK/stargazers) [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=flat&logo=windows&logoColor=white)](#) [![Electron](https://img.shields.io/badge/Electron-33-47848F?style=flat&logo=electron&logoColor=white)](#) [![JavaScript](https://img.shields.io/badge/JavaScript-ES2022-F7DF1E?style=flat&logo=javascript&logoColor=black)](#) [![License](https://img.shields.io/badge/license-MIT-green?style=flat)](#лицензия)
+
 ## Возможности
 
 - Профили **VLESS, VMess, Trojan, Shadowsocks, SOCKS5, HTTP**.
