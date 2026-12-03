@@ -1,0 +1,22 @@
+{
+  "name": "apfk",
+  "productName": "APFK",
+  "version": "1.1.0",
+  "description": "APFK - lightweight proxy/VPN client shell for the Xray core",
+  "main": "main.js",
+  "author": "APFK",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "icon": "node scripts/make-icon.js",
+    "pack": "node scripts/build-portable.js"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "resedit": "^2.0.3"
+  },
+  "allowScripts": {
+    "electron@33.4.11": true
+  }
+}
