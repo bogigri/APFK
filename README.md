@@ -22,6 +22,18 @@
 - Шесть акцентных цветов и отдельный выключатель анимации.
 - Лог ядра с копированием и очисткой.
 
+## Скриншоты
+
+<img src="docs/screenshots/home.png" alt="Главный экран APFK" width="820">
+
+| Серверы | Настройки |
+| --- | --- |
+| ![Серверы](docs/screenshots/servers.png) | ![Настройки](docs/screenshots/settings.png) |
+
+| Оформление | Зимняя тема |
+| --- | --- |
+| ![Темы](docs/screenshots/themes.png) | ![Зимняя тема](docs/screenshots/winter-home.png) |
+
 ## Быстрый старт
 
 Требуется [Node.js](https://nodejs.org/) 18+.
